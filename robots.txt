@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naviopathways.com/sitemap.xml
